@@ -1,5 +1,5 @@
 * ```/``` Our splash page where we explain what our app does
-  * ```Splash``` omponent
+  * ```Splash``` component
 
 * ```/map``` page where you can get directions and see crime density of financial district
   * ```Map``` component

@@ -1,9 +1,4 @@
-* ```/``` Our splash page where we explain what our app does
-  * ```Splash``` component
-
-* ```/map``` page where you can get directions and see crime density of financial district
-  * ```Map``` component
-  * ```SideBar``` component (lets us put in directions and toggle on crime density)
-* ```/map/crimes``` Statistic visualization page
-  * ```PieChart``` component (shows distribution of all crimes)
-  * ```BarChart``` component (shows crimes on the day of the week)
+* ```/``` This is the front page of our app.
+    * We do not have any other front end paths.
+    * Because we designed SafeWalk around mobile browser use, we decided that every bit of interaction will be designed around a UI slice of state instead of routing.
+    * Thus, this route will show the map, the heat map, the search form, the routes, etc.

@@ -1,2 +1,2 @@
 ### `intersections`
-+ `Get /api/intersections` - Returns a list of intersection objects.
++ `GET /api/intersections/all` - Returns an object that has a keys of generated routes with corresponding values. The corresponding values are also objects that contain two keys, directions and route. Both of these keys have associated values of arrays. Directions relates to an array of objects that holds information on the turn-by-turn directions, and the distance and duration to the next intersection. Route relates to and array of arrays, each containing the longitude and latitude of the intersection.
